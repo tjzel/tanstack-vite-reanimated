@@ -5,8 +5,12 @@ import viteTsConfigPaths from 'vite-tsconfig-paths'
 import tailwindcss from '@tailwindcss/vite'
 
 const config = defineConfig({
+  define: {
+    __DEV__: process.env.NODE_ENV !== 'production',
+    global: 'window',
+  },
   ssr: {
-    noExternal: ['react-native-reanimated'],
+    noExternal: ['react-native-reanimated', 'react-native-worklets'],
   },
   resolve: {
     extensions: [

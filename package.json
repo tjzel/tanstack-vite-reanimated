@@ -25,9 +25,9 @@
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-native": "^0.80.2",
-    "react-native-reanimated": "^4.0.1",
+    "react-native-reanimated": "4.1.0-jsx-fix",
     "react-native-web": "^0.21.0",
-    "react-native-worklets": "^0.4.1",
+    "react-native-worklets": "patch:react-native-worklets@npm%3A0.5.1#~/.yarn/patches/react-native-worklets-npm-0.5.1-dcf1422a19.patch",
     "tailwindcss": "^4.0.6",
     "vite-tsconfig-paths": "^5.1.4"
   },
@@ -44,5 +44,9 @@
     "vite": "^7.0.6",
     "vitest": "^3.0.5",
     "web-vitals": "^4.2.4"
-  }
+  },
+  "resolutions": {
+    "react-native": "npm:react-native-web@^0.21.0"
+  },
+  "packageManager": "yarn@4.9.4"
 }
